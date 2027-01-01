@@ -1,52 +1,51 @@
-![Hi, I'm Nazih BOUGUERBA](https://img.shields.io/badge/Hi%2C%20I'm%20Nazih%20BOUGUERBA-%F0%9F%91%8B-blueviolet?style=for-the-badge&logo=github)
+<div align="center">
 
-### 💻 Engineering Student | AI & ML Enthusiast | Tech Innovator
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=Nazih+Bouguerba;%C3%89l%C3%A8ve-ing%C3%A9nieur+%C3%A0+l'ENSTA+Paris;Data+Science+%C2%B7+IA+%C2%B7+Finance+%26+Assurance" alt="Nazih Bouguerba" />
 
-I'm an engineering student in a dual degree program between **ENIT** and **ENSTA Paris**, passionate about **Artificial Intelligence**, **Machine Learning**, and **System Design**.  
-I enjoy tackling complex challenges, optimizing systems, and exploring the latest technological advancements.
+**Je construis des modèles que l'on peut expliquer, évaluer et défendre.**
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nazih-bouguerba)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nazih.bouguerba@etudiant-enit.utm.tn)
 
-## 📚 About Me
+🎯 **Stage de fin d'études en Data / IA, à partir d'avril 2027**
 
-- 🎓 **Education:** Dual Degree in Advanced Techniques at **ENIT & ENSTA Paris**
-- 🤖 Passionate about **AI, ML, robotics, and embedded systems**
-- 🚀 Always eager to **learn**, **build**, and **innovate**
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👋 À propos
 
-### 🧑‍💻 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)
+- 🎓 Élève-ingénieur à l'**ENSTA Paris** (Institut Polytechnique de Paris), en double diplôme avec l'**ENIT**
+- 🧠 Intérêts : modélisation du risque, LLM et RAG, inférence économe en énergie
+- 🌍 Arabe · Français · Anglais · Espagnol (A2)
 
-### 🌐 Web Development
-**Frontend**  
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+## 🚀 Projets phares
 
-**Backend & Databases**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+### 🚗 [Refonte d'un tarif auto](https://github.com/NazihBG/tarification-rc-auto)
+Tarification de la responsabilité civile sur **354 000 contrats** : modèles fréquence et coût, validation temporelle.
+**Gini de 0,126 à 0,149** sur 2024, avec un prix explicable facteur par facteur.
+`Python` `GLM` `Actuariat`
 
-### 📊 Scientific & Technical Tools
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)
+### 🏦 [Risque de crédit IFRS 9](https://github.com/NazihBG/risque-credit-ifrs9)
+De la probabilité de défaut à la **provision sous scénarios**, avec un assistant qui interroge le portefeuille et la norme.
+AUC 0,681 sur l'année de test, limites documentées.
+`LightGBM` `SHAP` `LangGraph` `RAG`
 
----
+## 🧪 Autres projets
 
-## 🤝 Let's Connect!
+| Projet | En bref | Outils |
+|---|---|---|
+| [📈 FinSight, Agentic RAG financier](https://github.com/NazihBG/Agentic-RAG-Financial-Intelligence-System) | Prototype : RAG, 10 agents, prévision et backtest | LangGraph, FAISS, PyTorch |
+| [💬 Analyse de sentiment](https://github.com/NazihBG/Sentiment-analysis-ML-model) | Du sac de mots à BERT + LoRA (exactitude 0,774) | Transformers, PEFT |
+| [🔭 Gamma ou hadron](https://github.com/NazihBG/AI-ML-Project) | Classification sur le télescope MAGIC (83,2 %) | scikit-learn |
+| [💣 Démineur](https://github.com/NazihBG/Minesweeper) | Jeu graphique, en équipe | C, SDL2 |
 
-- ✉️ Email: [nazih.bouguerba@etudiant-enit.utm.tn](mailto:nazih.bouguerba@etudiant-enit.utm.tn)
-- 🔗 LinkedIn: [linkedin.com/in/nazih-bouguerba-036928328](https://www.linkedin.com/in/nazih-bouguerba-036928328)
-- 💻 GitHub: [github.com/NazihBG](https://github.com/NazihBG)
+## 🛠️ Boîte à outils
 
----
+<div align="center">
 
-> _"Innovating today, designing the future."_
+<img src="https://skillicons.dev/icons?i=py,cpp,c,sklearn,pytorch,fastapi,react,git,github,latex&perline=10" alt="Outils" />
+
+Aussi : SQL · MATLAB · pandas · LightGBM · LangGraph · Hugging Face
+
+</div>

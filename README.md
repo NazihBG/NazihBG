@@ -1,44 +1,74 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=Nazih+Bouguerba;Machine+Learning+%C2%B7+Data+%C2%B7+IA;Des+donn%C3%A9es+brutes+%C3%A0+la+d%C3%A9cision;LLM%2C+RAG+et+agents;Des+mod%C3%A8les+qui+s'expliquent" alt="Nazih Bouguerba" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2563EB,100:7C3AED&height=210&section=header&text=Nazih%20Bouguerba&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20AI&descSize=18&descAlignY=58" width="100%" alt="Nazih Bouguerba · Data Science, Machine Learning, AI" />
 
-**Je construis des modèles que l'on peut expliquer, évaluer et défendre.**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=600&color=3B82F6&center=true&vCenter=true&width=700&lines=%F0%9F%93%8A+Des+donn%C3%A9es+brutes+%C3%A0+la+d%C3%A9cision;%F0%9F%A4%96+LLM%2C+RAG+et+agents;%E2%9A%A1+Fine-tuning+avec+LoRA;%F0%9F%94%8E+Des+mod%C3%A8les+que+l'on+peut+expliquer" alt="Data, LLM, RAG, agents" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nazih-bouguerba)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nazih.bouguerba@etudiant-enit.utm.tn)
 
 </div>
 
----
-
 ## ⚡ En bref
 
 Élève-ingénieur à l'**ENSTA Paris** (Institut Polytechnique de Paris), en double diplôme avec l'**ENIT**. Je transforme des données en **modèles utiles** : on les comprend, on les mesure, on les remet en question.
 
-- 📊 **Data & ML** : tarification, risque de crédit, validation temporelle
-- 🤖 **IA générative** : LLM, RAG, agents, fine-tuning LoRA
+- 📊 **Data & ML** : modélisation, évaluation, explicabilité
+- 🤖 **IA générative** : LLM, RAG, agents, fine-tuning
 - 🔋 **Ce qui m'intrigue** : faire tourner les LLM en consommant moins d'énergie
 - 🌍 Arabe · Français · Anglais · Espagnol (A2)
 
-## 🚀 Projets phares
+## 🚀 Projets
 
-### 🚗 [Refonte d'un tarif auto](https://github.com/NazihBG/tarification-rc-auto)
-Tarification de la responsabilité civile sur **354 000 contrats** : modèles fréquence et coût, validation temporelle.
-**Gini de 0,126 à 0,149** sur 2024, avec un prix explicable facteur par facteur.
-`Python` `GLM` `Actuariat`
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 [FinSight · Agentic RAG](https://github.com/NazihBG/Agentic-RAG-Financial-Intelligence-System)
+10 agents, recherche augmentée et prévision, dans un prototype.
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 💬 [Sentiment · BERT + LoRA](https://github.com/NazihBG/Sentiment-analysis-ML-model)
+**Exactitude 0,774** en entraînant 0,27 % des paramètres.
+
+![Transformers](https://img.shields.io/badge/Transformers-E0A800?style=flat-square) ![LoRA](https://img.shields.io/badge/LoRA-8A2BE2?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td valign="top">
 
 ### 🏦 [Risque de crédit IFRS 9](https://github.com/NazihBG/risque-credit-ifrs9)
-De la probabilité de défaut à la **provision sous scénarios**, avec un assistant qui interroge le portefeuille et la norme.
-AUC 0,681 sur l'année de test, limites documentées.
-`LightGBM` `SHAP` `LangGraph` `RAG`
+De la probabilité de défaut à la provision, avec un assistant RAG.
 
-## 🧪 Autres projets
+![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-C2185B?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-00897B?style=flat-square)
 
-| Projet | En bref | Outils |
-|---|---|---|
-| [📈 FinSight, Agentic RAG financier](https://github.com/NazihBG/Agentic-RAG-Financial-Intelligence-System) | Prototype : RAG, 10 agents, prévision et backtest | LangGraph, FAISS, PyTorch |
-| [💬 Analyse de sentiment](https://github.com/NazihBG/Sentiment-analysis-ML-model) | Du sac de mots à BERT + LoRA (exactitude 0,774) | Transformers, PEFT |
-| [🔭 Gamma ou hadron](https://github.com/NazihBG/AI-ML-Project) | Classification sur le télescope MAGIC (83,2 %) | scikit-learn |
+</td>
+<td valign="top">
+
+### 🚗 [Tarification auto](https://github.com/NazihBG/tarification-rc-auto)
+354 000 contrats : **Gini de 0,126 à 0,149**, prix explicable.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![GLM](https://img.shields.io/badge/GLM-455A64?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🔭 [Gamma ou hadron](https://github.com/NazihBG/AI-ML-Project)
+Classification sur le télescope MAGIC : **83,2 %**.
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square) ![KNN](https://img.shields.io/badge/KNN-1f6feb?style=flat-square)
+
+</td>
+<td></td>
+</tr>
+</table>
 
 ## 🛠️ Boîte à outils
 
@@ -50,3 +80,5 @@ AUC 0,681 sur l'année de test, limites documentées.
 
 **Data**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-DA5B0B?style=for-the-badge&logo=jupyter&logoColor=white) ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:0F2027&height=110&section=footer" width="100%" alt="" />
